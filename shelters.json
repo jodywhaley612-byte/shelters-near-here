@@ -1,5 +1,5 @@
 {
- "version": "2026-12-26.1",
+ "version": "2026-12-27",
  "updated": "December 26, 2026",
  "count": 897,
  "shelters": [
@@ -10187,23 +10187,6 @@
    "status_url": ""
   },
   {
-   "id": "600",
-   "shelter": "Alexander City Municipal Complex",
-   "address": "281 James D. Nabors Dr",
-   "city": "Alexander City",
-   "state_code": "AL",
-   "county": "Tallapoosa",
-   "lat": "32.9274",
-   "lng": "-85.96023",
-   "phone": "(256) 234-3421",
-   "pet_friendly": "No",
-   "kind": "Safer",
-   "opening_policy": "According to Tallapoosa County EMA, this is a Safer Place; opening is conditional on forecasted threat level. Call to check if it is open before you travel.",
-   "pet_policy": "According to Tallapoosa County EMA: no pets; service animals only.",
-   "photo_url": "",
-   "status_url": "https://tallaco.com/departments/ema/"
-  },
-  {
    "id": "601",
    "shelter": "Camp Hill Community Safe Room",
    "address": "325 S Main St",
@@ -15251,6 +15234,23 @@
    "pet_policy": "Pet policy not published \u2014 assume pets are not allowed.",
    "photo_url": "",
    "status_url": "https://www.stonecountyms.gov/emergency-management/"
+  },
+  {
+   "id": "898",
+   "shelter": "Abanda Community Shelter",
+   "address": "1077 County Rd 139",
+   "city": "Wadley",
+   "state_code": "AL",
+   "county": "Chambers",
+   "lat": "33.10081",
+   "lng": "-85.53263",
+   "phone": "(334) 576-0914",
+   "pet_friendly": "No",
+   "kind": "Safer",
+   "opening_policy": "According to Chambers County 911 & EMA, this is a FEMA designated shelter. Call dispatch to find out if and when the shelter is open before you travel.",
+   "pet_policy": "Pet policy not published \u2014 assume pets are not allowed.",
+   "photo_url": "",
+   "status_url": "https://chamberscounty911.org/evacuation-routes-and-emergency-shelter"
   }
  ]
 }
