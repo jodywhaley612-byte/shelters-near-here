@@ -1,7 +1,7 @@
 {
- "version": "2026-12-30",
+ "version": "2026-12-30.1",
  "updated": "December 30, 2026",
- "count": 902,
+ "count": 903,
  "shelters": [
   {
    "id": "1",
@@ -15329,6 +15329,23 @@
    "county": "Greene",
    "lat": "32.82771",
    "lng": "-87.87068",
+   "phone": "(205) 372-1911",
+   "pet_friendly": "No",
+   "kind": "Fema",
+   "opening_policy": "Opening policy not published — call to check if it is open before you travel.",
+   "pet_policy": "Pet policy not published — assume pets are not allowed.",
+   "photo_url": "",
+   "status_url": ""
+  },
+  {
+   "id": "904",
+   "shelter": "Knoxville Volunteer Fire Department Storm Shelter",
+   "address": "3080 County Road 217",
+   "city": "Knoxville",
+   "state_code": "AL",
+   "county": "Greene",
+   "lat": "32.98773",
+   "lng": "-87.82335",
    "phone": "(205) 372-1911",
    "pet_friendly": "No",
    "kind": "Fema",
