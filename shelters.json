@@ -1,7 +1,7 @@
 {
- "version": "2026-12-30.4",
+ "version": "2026-12-30.5",
  "updated": "December 30, 2026",
- "count": 907,
+ "count": 908,
  "shelters": [
   {
    "id": "1",
@@ -15414,6 +15414,23 @@
    "county": "Greene",
    "lat": "33.05282",
    "lng": "-87.97643",
+   "phone": "(205) 372-1911",
+   "pet_friendly": "No",
+   "kind": "Fema",
+   "opening_policy": "Opening policy not published — call to check if it is open before you travel.",
+   "pet_policy": "Pet policy not published — assume pets are not allowed.",
+   "photo_url": "",
+   "status_url": ""
+  },
+  {
+   "id": "909",
+   "shelter": "Inez Hicks Serenity Storm Shelter",
+   "address": "29 Galaxy Drive",
+   "city": "Eutaw",
+   "state_code": "AL",
+   "county": "Greene",
+   "lat": "32.91575",
+   "lng": "-88.00592",
    "phone": "(205) 372-1911",
    "pet_friendly": "No",
    "kind": "Fema",
