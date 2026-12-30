@@ -1,7 +1,7 @@
 {
- "version": "2026-12-30.3",
+ "version": "2026-12-30.4",
  "updated": "December 30, 2026",
- "count": 906,
+ "count": 907,
  "shelters": [
   {
    "id": "1",
@@ -15397,6 +15397,23 @@
    "county": "Greene",
    "lat": "32.99543",
    "lng": "-87.90585",
+   "phone": "(205) 372-1911",
+   "pet_friendly": "No",
+   "kind": "Fema",
+   "opening_policy": "Opening policy not published — call to check if it is open before you travel.",
+   "pet_policy": "Pet policy not published — assume pets are not allowed.",
+   "photo_url": "",
+   "status_url": ""
+  },
+  {
+   "id": "908",
+   "shelter": "Mantua-Lewston Volunteer Fire Department Storm Shelter",
+   "address": "9372 County Road 60",
+   "city": "Eutaw",
+   "state_code": "AL",
+   "county": "Greene",
+   "lat": "33.05282",
+   "lng": "-87.97643",
    "phone": "(205) 372-1911",
    "pet_friendly": "No",
    "kind": "Fema",
