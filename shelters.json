@@ -1,7 +1,7 @@
 {
- "version": "2026-12-30.7",
+ "version": "2026-12-30.8",
  "updated": "December 30, 2026",
- "count": 910,
+ "count": 912,
  "shelters": [
   {
    "id": "1",
@@ -15470,6 +15470,40 @@
    "kind": "Fema",
    "opening_policy": "Opening policy not published — call to check if it is open before you travel.",
    "pet_policy": "Pet policy not published — assume pets are not allowed.",
+   "photo_url": "",
+   "status_url": ""
+  },
+  {
+   "id": "912",
+   "shelter": "Greene County I-20/59 Eastbound Rest Area Safer Place",
+   "address": "I-20/59 Eastbound Rest Area, Milepost 38",
+   "city": "Eutaw",
+   "state_code": "AL",
+   "county": "Greene",
+   "lat": "32.84393",
+   "lng": "-87.95230",
+   "phone": "(205) 372-2445",
+   "pet_friendly": "No",
+   "kind": "Safer",
+   "opening_policy": "Safer place inside the rest area building — not a FEMA shelter. Call to check before you travel.",
+   "pet_policy": "Pets are prohibited in rest area facilities, except for service animals.",
+   "photo_url": "",
+   "status_url": ""
+  },
+  {
+   "id": "913",
+   "shelter": "Greene County I-20/59 Westbound Rest Area Safer Place",
+   "address": "I-20/59 Westbound Rest Area, Milepost 39",
+   "city": "Eutaw",
+   "state_code": "AL",
+   "county": "Greene",
+   "lat": "32.85780",
+   "lng": "-87.94110",
+   "phone": "(205) 372-2446",
+   "pet_friendly": "No",
+   "kind": "Safer",
+   "opening_policy": "Safer place inside the rest area building — not a FEMA shelter. Call to check before you travel.",
+   "pet_policy": "Pets are prohibited in rest area facilities, except for service animals.",
    "photo_url": "",
    "status_url": ""
   }
